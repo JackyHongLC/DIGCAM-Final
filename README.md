@@ -15,8 +15,15 @@
 | --- | --- |
 | [`Part1/TCore20/T_CORE.v`](Part1/TCore20/T_CORE.v) | 頂層電路。專案設定 `T_CORE.qsf` 和時序限制 `T_CORE.sdc` 在同一層。 |
 | [`Part1/TCore20/rtl/core/`](Part1/TCore20/rtl/core/) | [`e203_exu_decode.v`](Part1/TCore20/rtl/core/e203_exu_decode.v) 解碼 `dct2`，[`e203_exu_alu_dpath.v`](Part1/TCore20/rtl/core/e203_exu_alu_dpath.v) 執行乘加。 |
-| [`Part1/TCore20/output_files/T_CORE.sof`](Part1/TCore20/output_files/T_CORE.sof) | 用 Quartus Programmer 載入。修改電路後先執行 Processing → Start Compilation。 |
-| [`Part1/board.c`](Part1/board.c)、[`Part1/board.sh`](Part1/board.sh) | 韌體與編譯腳本。依 [T-Core 下載步驟](Part1/README.md#t-core) 上板，檢查 UART 顯示 `mismatches=0`。 |
+| [`Part1/TCore20/output_files/T_CORE.sof`](Part1/TCore20/output_files/T_CORE.sof) | 已編譯的 FPGA 設定檔。 |
+| [`Part1/board.c`](Part1/board.c)、[`Part1/board.sh`](Part1/board.sh) | DIGCAM 韌體與編譯腳本。 |
+
+#### FPGA 建置與程式下載流程
+
+1. **編譯電路**　用 Quartus Prime 18.1 開啟 `Part1/TCore20/T_CORE.qpf`。專案主時脈已設為 20 MHz。選 **Processing → Start Compilation**，完成後檢查時序與資源使用量。
+2. **燒錄 FPGA**　切到 MAX10 JTAG，在 Quartus Programmer 選 `T-Core [USB-1]`，確認元件為 `10M50DAF484`。載入 `output_files/T_CORE.sof`，勾選 **Program/Configure**，按 **Start**，確認顯示 [100% Successful](Part1/evidence/90-JTAG.png)。
+3. **編譯與下載韌體**　在 Ubuntu 完成 [Part 1 環境設定與測試](Part1/README.md) 後，進入 `Part1` 執行 `bash board.sh`。切到 RISC-V JTAG，將裝置連到虛擬機，在 `~/digcam-build/sdk` 執行 `make upload PROGRAM=digcam`，將韌體寫入板上 Flash。
+4. **驗證 UART**　依 Lab 4 第 55 頁，以 115200 bps 連線。例如 `sudo screen /dev/ttyUSB0 115200`，裝置名稱依實際埠號調整。重設開發板後，確認[終端輸出](Part1/evidence/90-terminal.png)為 `DIGCAM bytes=16384 mismatches=0`。
 
 ### Part 2　PYNQ-Z2 影像校正與 DCT
 
