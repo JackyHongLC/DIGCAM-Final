@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Dec 22 15:53:47 2026
+# Process ID: 9192
+# Current directory: C:/Users/User/Downloads/test/FPGA_80up/prj/cam.runs/synth_1
+# Command line: vivado.exe -log digcam_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source digcam_wrapper.tcl
+# Log file: C:/Users/User/Downloads/test/FPGA_80up/prj/cam.runs/synth_1/digcam_wrapper.vds
+# Journal file: C:/Users/User/Downloads/test/FPGA_80up/prj/cam.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source digcam_wrapper.tcl -notrace

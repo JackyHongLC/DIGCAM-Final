@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Dec 23 00:24:26 2026
+# Process ID: 5836
+# Current directory: C:/Users/User/Downloads/test/FPGA_80up/prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent11092 C:\Users\User\Downloads\test\FPGA_80up\prj\cam.xpr
+# Log file: C:/Users/User/Downloads/test/FPGA_80up/prj/vivado.log
+# Journal file: C:/Users/User/Downloads/test/FPGA_80up/prj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/User/Downloads/test/FPGA_80up/prj/cam.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:10 . Memory (MB): peak = 1113.652 ; gain = 0.000
+update_compile_order -fileset sources_1
+open_bd_design {C:/Users/User/Downloads/test/FPGA_80up/prj/cam.srcs/sources_1/bd/digcam/digcam.bd}
+Reading block design file <C:/Users/User/Downloads/test/FPGA_80up/prj/cam.srcs/sources_1/bd/digcam/digcam.bd>...
+Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Adding component instance block -- xilinx.com:module_ref:ccdpp_dct:1.0 - ccdpp_dct_0
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - pc
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - one
+Successfully read diagram <digcam> from block design file <C:/Users/User/Downloads/test/FPGA_80up/prj/cam.srcs/sources_1/bd/digcam/digcam.bd>
+open_bd_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:11 . Memory (MB): peak = 1190.793 ; gain = 77.141
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 23 00:27:30 2026...

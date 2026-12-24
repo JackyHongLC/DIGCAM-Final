@@ -1,0 +1,6 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+PASS mode=0 coefficients=8192 mismatches=0 busy_cycles=133120 bench_cycles=154674
+PASS mode=1 coefficients=8192 mismatches=0 busy_cycles=18432 bench_cycles=39978
+RTL PASS: 1 vs 8 lanes, compute speedup = 7.2222x, with testbench AXI = 3.8690x
+$finish called at time : 1946640 ns : File "C:/Users/User/Downloads/test/FPGA_80up/sim/tb_dct.sv" Line 95

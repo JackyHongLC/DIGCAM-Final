@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+C:/Users/User/Downloads/test/FPGA_80up/hw/ccdpp_dct.v,1797925875,verilog,,,,ccdpp_dct,,axi_vip_v1_1_8;processing_system7_vip_v1_0_10;uvm;xilinx_vip,../../../../cam.gen/sources_1/bd/digcam/ipshared/34f8/hdl;../../../../cam.gen/sources_1/bd/digcam/ipshared/ec67/hdl;C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include,,,,,
+C:/Users/User/Downloads/test/FPGA_80up/prj/cam.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,axi_vip_v1_1_8;processing_system7_vip_v1_0_10;uvm;xilinx_vip,,,,,,
+C:/Users/User/Downloads/test/FPGA_80up/sim/tb_dct.sv,1797925943,systemVerilog,,,,tb_dct,,axi_vip_v1_1_8;processing_system7_vip_v1_0_10;uvm;xilinx_vip,../../../../cam.gen/sources_1/bd/digcam/ipshared/34f8/hdl;../../../../cam.gen/sources_1/bd/digcam/ipshared/ec67/hdl;C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include,,,,,

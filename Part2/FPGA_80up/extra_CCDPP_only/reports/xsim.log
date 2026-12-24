@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Dec 22 15:46:45 2026
+# Process ID: 12652
+# Current directory: C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/vsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/ccdpp_test/xsim_script.tcl}
+# Log file: C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/vsim/xsim.log
+# Journal file: C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/vsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/ccdpp_test/xsim_script.tcl
+# xsim {ccdpp_test} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+RTL PASS: image 64 rows / 8192 pixels, 6 extra rows / 768 edge cases
+Image: negative odd reference sums = 0, wrapped bytes = 224
+$finish called at time : 194720 ns : File "C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/vsim/tb.sv" Line 103
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Dec 22 15:46:54 2026...

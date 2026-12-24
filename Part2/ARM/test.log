@@ -1,0 +1,9 @@
+build complete. Check: file digcam60
+digcam60: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.2.0, BuildID[sha1]=1dad660b59b2d712ef548e13f466d2b0e5888b83, not stripped
+[60] array -> printf: PASS
+[70] SD file -> printf: PASS
+[80] SD file -> SD output: PASS
+ 16384 result60.txt
+ 16384 result70.txt
+ 16384 result80.txt
+ 49152 total

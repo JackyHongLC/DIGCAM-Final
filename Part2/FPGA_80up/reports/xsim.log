@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Dec 22 15:52:35 2026
+# Process ID: 9324
+# Current directory: C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/dsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/dct_test/xsim_script.tcl}
+# Log file: C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/dsim/xsim.log
+# Journal file: C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/dsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/dct_test/xsim_script.tcl
+# xsim {dct_test} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PASS mode=0 coefficients=8192 mismatches=0 busy_cycles=133120 bench_cycles=154674
+PASS mode=1 coefficients=8192 mismatches=0 busy_cycles=18432 bench_cycles=39978
+RTL PASS: 1 vs 8 lanes, compute speedup = 7.2222x, with testbench AXI = 3.8690x
+$finish called at time : 1946640 ns : File "C:/Users/User/Documents/Codex/2026-12-22/vitis-ide/work/dsim/tb_dct.sv" Line 95
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Dec 22 15:52:46 2026...
