@@ -1,0 +1,8 @@
+Part1/win/
+Part1/simcheck/
+Part1/TCore20/db/
+Part1/TCore20/incremental_db/
+__pycache__/
+.ipynb_checkpoints/
+*.bak
+Thumbs.db

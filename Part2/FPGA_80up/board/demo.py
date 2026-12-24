@@ -81,7 +81,7 @@ def report(data,other=None,printing=False):
     button='<button onclick="window.print()">列印或另存 PDF</button>' if printing else ""
     parts=[STYLE,'<section class="cam"><div class="line"><div class="meta">DIGCAM　/　PYNQ-Z2　/　實板量測</div>'+button+'</div>',
            '<h1>影像前處理與定點 DCT 的硬體加速</h1>',
-           '<div class="note">Implementation 3　｜　ARM Cortex-A9　｜　PL %.0f MHz　｜　GCC -O%s　｜　每版 %d 次，中位數</div>'%(data["clock_mhz"],data["opt"],data["repeats"]),
+           '<div class="note">Implementation 4　｜　ARM Cortex-A9　｜　PL %.0f MHz　｜　GCC -O%s　｜　每版 %d 次，中位數</div>'%(data["clock_mhz"],data["opt"],data["repeats"]),
            '<div class="metrics"><div>含傳輸的運算加速<strong>%.2f 倍</strong></div><div>含檔案讀寫加速<strong>%.2f 倍</strong></div><div>最終輸出錯誤<strong>%d / 16,384</strong></div></div>'%(a,b,data["mismatches"]),
            '<h2>每張影像的處理時間</h2><table><thead><tr><th>版本</th><th>運算 ms</th><th>運算加速</th><th>含讀寫 ms</th><th>整體加速</th><th>PL 週期</th></tr></thead><tbody>']
     for n,x,y,z,w,e in t:

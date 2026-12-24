@@ -2,11 +2,11 @@
 
 **主要結果（GCC `-O2`）**　八路 FPGA 將每張圖的處理時間從 **32.439 ms 降至 23.622 ms**，含檔案讀寫的整體加速為 **1.37 倍**。單看影像前處理（CCDPP）和離散餘弦轉換（DCT），加速為 **8.00 倍**。
 
-本專案採用 Implementation 3。ARM 負責 SD 卡讀寫、控制、量化與驗證，FPGA 負責像素偏差校正和定點 DCT。
+本專案採用 Implementation 4。ARM 負責 SD 卡讀寫、控制、量化與驗證，FPGA 負責像素偏差校正和定點 DCT。
 
 ## 先開哪個檔案？
 
-以下路徑都從 `C:\Users\User\Downloads\test\FPGA_80up` 開始。
+以下路徑都從 `Part2/FPGA_80up` 開始。
 
 - **看電路**　用 Vivado 2020.2 開啟 [`prj/cam.xpr`](prj/cam.xpr)，點「Open Block Design」查看 [`digcam.bd`](prj/cam.srcs/sources_1/bd/digcam/digcam.bd)。建置與接線步驟見 [`README_先看這裡.md`](README_先看這裡.md)。
 - **展示或重測**　電腦上的檔案是 [`board/DIGCAM.ipynb`](board/DIGCAM.ipynb)，板上 Jupyter 開啟 `FPGA_80up/DIGCAM.ipynb`。「全部執行」顯示已存結果。板子空閒時可按「開始實板測試」，再跑最後一格列印。

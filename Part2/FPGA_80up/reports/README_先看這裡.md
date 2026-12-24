@@ -1,6 +1,6 @@
 # DIGCAM 實板操作與 Vivado 建置
 
-本專案採用老師的 Implementation 3 分工。PS 的 ARM 負責 SD 卡、控制、量化、輸出與驗證。PL 以 Verilog 實作 CCDPP 與定點 DCT。用 Vivado 2020.2 建置電路，板上 Linux 使用 GCC 編譯 C，Jupyter 負責介面。以下路徑相對於 FPGA_80up 資料夾。
+本專案採用老師的 Implementation 4 分工。PS 的 ARM 負責 SD 卡、控制、量化、輸出與驗證。PL 以 Verilog 實作 CCDPP 與定點 DCT。用 Vivado 2020.2 建置電路，板上 Linux 使用 GCC 編譯 C，Jupyter 負責介面。以下路徑相對於 FPGA_80up 資料夾。
 
 ## 先開哪個檔案
 

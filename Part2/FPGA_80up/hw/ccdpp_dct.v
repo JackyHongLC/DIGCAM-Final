@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-// DIGCAM Implementation 3. 8-row CCDPP + fixed-point DCT, 1 or 8 active lanes.
+// DIGCAM Implementation 4. 8-row CCDPP + fixed-point DCT, 1 or 8 active lanes.
 module ccdpp_dct (
     (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 aclk CLK",
        X_INTERFACE_PARAMETER = "XIL_INTERFACENAME aclk, ASSOCIATED_BUSIF s_axi, ASSOCIATED_RESET aresetn" *)
