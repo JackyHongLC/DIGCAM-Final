@@ -1,0 +1,20 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  us/call  us/call  name    
+ 50.00      0.12     0.12  4096000     0.03     0.06  F.constprop.0
+ 45.83      0.23     0.11 65536000     0.00     0.00  Y
+  4.17      0.24     0.01  4096000     0.00     0.00  CodecPopPixel
+  0.00      0.24     0.00  8192000     0.00     0.00  C
+  0.00      0.24     0.00  4096000     0.00     0.00  CodecPushPixel
+  0.00      0.24     0.00    64000     0.00     3.59  CodecDoFdct
+  0.00      0.24     0.00    16384     0.00     0.00  UatSend
+  0.00      0.24     0.00     8320     0.00     0.00  CcdPopPixel
+  0.00      0.24     0.00     8192     0.00     0.00  CcdppPopPixel
+  0.00      0.24     0.00      500     0.00   480.00  CntrlCompressImage
+  0.00      0.24     0.00        1     0.00     0.00  CcdCapture
+codec us/frame [197.354, 182.63, 183.12, 187.716, 182.368, 184.198, 201.558, 189.552, 190.666] median 187.716
+optimized us/frame [116.96, 117.134, 116.392, 114.732, 126.326, 124.482, 116.93, 118.49, 126.416] median 117.134
+PASS 16384/16384 each run. Speedup 1.603x

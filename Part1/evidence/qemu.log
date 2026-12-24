@@ -1,0 +1,891 @@
+python determined to be '/usr/bin/python3'
+python version: Python 3.12.3
+mkvenv: Creating non-isolated virtual environment at 'pyvenv'
+mkvenv: checking for meson>=1.6.0
+mkvenv: checking for pycotap>=1.1.0
+mkvenv: installing meson==1.12.0, pycotap==1.3.1
+mkvenv: checking for qemu.qmp>=0.0.5
+mkvenv: checking for setuptools>=63.1.0
+mkvenv: checking for wheel>=0.41.2
+mkvenv: checking for pip>=23.2.1
+mkvenv: installing qemu.qmp==0.0.6
+mkvenv: installing /home/riscv/digcam-build/emu/python
+The Meson build system
+Version: 1.12.0
+Source dir: /home/riscv/digcam-build/emu
+Build dir: /home/riscv/digcam-build/qb
+Build type: native build
+Project name: qemu
+Project version: 11.1.50
+C compiler for the host machine: cc -m64 (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0")
+C linker for the host machine: cc -m64 ld.bfd 2.42
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program scripts/symlink-install-tree.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/symlink-install-tree.py)
+Program sh found: YES (/usr/bin/sh)
+Program python3 found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3)
+C++ compiler for the host machine: c++ -m64 (gcc 13.3.0 "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0")
+C++ linker for the host machine: c++ -m64 ld.bfd 2.42
+Compiler for language rust skipped: feature rust disabled
+Program iasl found: NO
+Checking for size of "void *" : 8 
+Compiler for C supports arguments -fno-link-libatomic: NO 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Checking if "-fzero-call-used-regs=used-gpr" compiles: YES 
+Compiler for C supports arguments -mcx16: YES 
+Compiler for C supports arguments -msse2: YES 
+Compiler for C supports arguments -D_GNU_SOURCE: YES 
+Compiler for C supports arguments -D_FILE_OFFSET_BITS=64: YES 
+Compiler for C supports arguments -D_LARGEFILE_SOURCE: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -fno-common: YES 
+Compiler for C supports arguments -fwrapv: YES 
+Compiler for C supports arguments -ftrivial-auto-var-init=zero: YES 
+Compiler for C supports arguments -fzero-init-padding-bits=all: NO 
+Compiler for C supports arguments -fzero-call-used-regs=used-gpr: YES 
+Compiler for C supports arguments -fstack-protector-strong: YES 
+Compiler for C supports arguments -Wempty-body: YES 
+Compiler for C supports arguments -Wendif-labels: YES 
+Compiler for C supports arguments -Wexpansion-to-defined: YES 
+Compiler for C supports arguments -Wformat-overflow=2: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wformat-y2k: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-fallthrough=2: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wold-style-declaration: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wshadow=local: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wvla: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wno-gnu-variable-sized-type-not-at-end: NO 
+Compiler for C supports arguments -Wno-initializer-overrides: NO 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-psabi: YES 
+Compiler for C supports arguments -Wno-shift-negative-value: YES 
+Compiler for C supports arguments -Wno-string-plus-int: NO 
+Compiler for C supports arguments -Wno-tautological-type-limit-compare: NO 
+Compiler for C supports arguments -Wno-typedef-redefinition: NO 
+Compiler for C++ supports arguments -mcx16: YES 
+Compiler for C++ supports arguments -msse2: YES 
+Compiler for C++ supports arguments -D_GNU_SOURCE: YES 
+Compiler for C++ supports arguments -D_FILE_OFFSET_BITS=64: YES 
+Compiler for C++ supports arguments -D_LARGEFILE_SOURCE: YES 
+Compiler for C++ supports arguments -fno-strict-aliasing: YES 
+Compiler for C++ supports arguments -fno-common: YES 
+Compiler for C++ supports arguments -fwrapv: YES 
+Compiler for C++ supports arguments -ftrivial-auto-var-init=zero: YES 
+Compiler for C++ supports arguments -fzero-init-padding-bits=all: NO 
+Compiler for C++ supports arguments -fzero-call-used-regs=used-gpr: YES 
+Compiler for C++ supports arguments -D__STDC_LIMIT_MACROS: YES 
+Compiler for C++ supports arguments -D__STDC_CONSTANT_MACROS: YES 
+Compiler for C++ supports arguments -D__STDC_FORMAT_MACROS: YES 
+Compiler for C++ supports arguments -fstack-protector-strong: YES 
+Compiler for C++ supports arguments -Wempty-body: YES 
+Compiler for C++ supports arguments -Wendif-labels: YES 
+Compiler for C++ supports arguments -Wexpansion-to-defined: YES 
+Compiler for C++ supports arguments -Wformat-overflow=2: YES 
+Compiler for C++ supports arguments -Wformat-security: YES 
+Compiler for C++ supports arguments -Wformat-y2k: YES 
+Compiler for C++ supports arguments -Wignored-qualifiers: YES 
+Compiler for C++ supports arguments -Wimplicit-fallthrough=2: YES 
+Compiler for C++ supports arguments -Winit-self: YES 
+Compiler for C++ supports arguments -Wmissing-format-attribute: YES 
+Compiler for C++ supports arguments -Wmissing-prototypes: NO 
+Compiler for C++ supports arguments -Wnested-externs: NO 
+Compiler for C++ supports arguments -Wold-style-declaration: NO 
+Compiler for C++ supports arguments -Wold-style-definition: NO 
+Compiler for C++ supports arguments -Wredundant-decls: YES 
+Compiler for C++ supports arguments -Wshadow=local: YES 
+Compiler for C++ supports arguments -Wstrict-prototypes: NO 
+Compiler for C++ supports arguments -Wtype-limits: YES 
+Compiler for C++ supports arguments -Wundef: YES 
+Compiler for C++ supports arguments -Wvla: YES 
+Compiler for C++ supports arguments -Wwrite-strings: YES 
+Compiler for C++ supports arguments -Wno-gnu-variable-sized-type-not-at-end: NO 
+Compiler for C++ supports arguments -Wno-initializer-overrides: NO 
+Compiler for C++ supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C++ supports arguments -Wno-psabi: YES 
+Compiler for C++ supports arguments -Wno-shift-negative-value: YES 
+Compiler for C++ supports arguments -Wno-string-plus-int: NO 
+Compiler for C++ supports arguments -Wno-tautological-type-limit-compare: NO 
+Compiler for C++ supports arguments -Wno-typedef-redefinition: NO 
+Program cgcc found: NO
+Library m found: YES
+Run-time dependency threads found: YES
+Library util found: YES
+Run-time dependency appleframeworks found: NO  (tried framework)
+Found pkg-config: YES (/usr/bin/pkg-config) 1.8.1
+Run-time dependency glib-2.0 found: YES 2.80.0
+Run-time dependency gmodule-no-export-2.0 found: YES 2.80.0
+Program scripts/xml-preprocess.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/xml-preprocess.py)
+Run-time dependency zlib found: YES 1.3
+Run-time dependency appleframeworks found: NO  (tried framework)
+Run-time dependency appleframeworks found: NO  (tried framework)
+Checking for function "shm_open" : YES 
+Run-time dependency capstone found: YES 4.0.2
+Run-time dependency gmp found: YES 6.3.0
+Run-time dependency x11 found: NO  (tried pkg-config)
+Checking for function "gettid" : YES 
+Run-time dependency libselinux found: YES 3.5
+Checking for function "malloc_trim" : YES 
+Run-time dependency fuse3 found: NO  (tried pkg-config)
+Run-time dependency libbpf found: NO  (tried pkg-config)
+Run-time dependency libdw found: NO  (tried pkg-config)
+Header "linux/fs.h" has symbol "FIFREEZE" : YES 
+Header "linux/fs.h" has symbol "FITRIM" : YES 
+Has header "linux/magic.h" : YES 
+Has header "valgrind/valgrind.h" : NO 
+Has header "linux/btrfs.h" : YES 
+Has header "libdrm/drm.h" : NO 
+Has header "linux/openat2.h" : YES 
+Has header "pty.h" : YES 
+Has header "sys/disk.h" : NO 
+Has header "sys/ioccom.h" : NO 
+Has header "sys/kcov.h" : NO 
+Checking for function "close_range" : NO 
+Checking for function "accept4" : YES 
+Checking for function "clock_adjtime" : YES 
+Checking for function "dup3" : YES 
+Checking for function "fallocate" : YES 
+Checking for function "posix_fallocate" : YES 
+Checking for function "sched_getcpu" : NO 
+Checking for function "posix_memalign" : YES 
+Checking for function "_aligned_malloc" : NO 
+Checking for function "valloc" : YES 
+Checking for function "memalign" : YES 
+Checking for function "ppoll" : YES 
+Checking for function "preadv" : YES 
+Checking for function "pthread_fchdir_np" : NO 
+Checking for function "sendfile" : YES 
+Checking for function "setns" : YES 
+Checking for function "unshare" : YES 
+Checking for function "syncfs" : YES 
+Checking for function "sync_file_range" : YES 
+Checking for function "timerfd_create" : YES 
+Checking for function "getloadavg" : YES 
+Checking for function "htonll" : NO 
+Checking for function "copy_file_range" : YES 
+Checking for function "getifaddrs" : YES 
+Checking for function "openpty" with dependency -lutil: YES 
+Checking for function "strchrnul" : YES 
+Checking for function "system" : YES 
+Header "sys/inotify.h" has symbol "inotify_init1" : YES 
+Checking for function "inotify_init1" : YES 
+Header "linux/blkzoned.h" has symbol "BLKOPENZONE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_PUNCH_HOLE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_KEEP_SIZE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_ZERO_RANGE" : YES 
+Has header "linux/fiemap.h" : YES 
+Header "linux/fs.h" has symbol "FS_IOC_FIEMAP" : YES 
+Header "sched.h" has symbol "getcpu" : YES 
+Checking for function "getrandom" : YES 
+Header "sys/random.h" has symbol "GRND_NONBLOCK" : YES 
+Header "sys/prctl.h" has symbol "PR_SET_TIMERSLACK" : YES 
+Header "linux/rtnetlink.h" has symbol "IFLA_PROTO_DOWN" : YES 
+Header "sys/sysmacros.h" has symbol "makedev" : YES 
+Header "getopt.h" has symbol "optreset" : NO 
+Header "netinet/in.h" has symbol "IPPROTO_MPTCP" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPCNT" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPIDLE" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPINTVL" : YES 
+Checking whether type "struct sigevent" has member "sigev_notify_thread_id" : NO 
+Checking whether type "struct stat" has member "st_atim" : YES 
+Checking whether type "struct blk_zone" has member "capacity" : YES 
+Checking for type "struct iovec" : YES 
+Checking for type "struct utmpx" : YES 
+Header "asm/hwprobe.h" has symbol "RISCV_HWPROBE_EXT_ZBA" : NO 
+Header "linux/vm_sockets.h" has symbol "AF_VSOCK" : YES 
+Program scripts/minikconf.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/minikconf.py)
+Configuring riscv64-linux-user-config-target.h using configuration
+Program scripts/make-config-poison.sh found: YES (/home/riscv/digcam-build/emu/scripts/make-config-poison.sh)
+
+Executing subproject libvhost-user for machine: host 
+
+libvhost-user| Project name: libvhost-user
+libvhost-user| Project version: undefined
+libvhost-user| C compiler for the host machine: cc -m64 (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0")
+libvhost-user| C linker for the host machine: cc -m64 ld.bfd 2.42
+libvhost-user| Compiler for C supports arguments -Wsign-compare: YES
+libvhost-user| Compiler for C supports arguments -Wdeclaration-after-statement: YES
+libvhost-user| Compiler for C supports arguments -Wstrict-aliasing: YES
+libvhost-user| Dependency threads for host machine found: YES unknown (cached)
+libvhost-user| Dependency glib-2.0 for host machine found: YES 2.80.0 (overridden)
+libvhost-user| Build targets in project: 4
+libvhost-user| Subproject libvhost-user finished.
+
+
+Executing subproject libvduse for machine: host 
+
+libvduse| Project name: libvduse
+libvduse| Project version: undefined
+libvduse| C compiler for the host machine: cc -m64 (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0")
+libvduse| C linker for the host machine: cc -m64 ld.bfd 2.42
+libvduse| Compiler for C supports arguments -Wsign-compare: YES (cached)
+libvduse| Compiler for C supports arguments -Wdeclaration-after-statement: YES (cached)
+libvduse| Compiler for C supports arguments -Wstrict-aliasing: YES (cached)
+libvduse| Build targets in project: 5
+libvduse| Subproject libvduse finished.
+
+Configuring config-host.h using configuration
+Configuring run using configuration
+Program scripts/hxtool found: YES (/home/riscv/digcam-build/emu/scripts/hxtool)
+Program scripts/shaderinclude.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/shaderinclude.py)
+Program scripts/qapi-gen.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/qapi-gen.py)
+Program scripts/qemu-version.sh found: YES (/home/riscv/digcam-build/emu/scripts/qemu-version.sh)
+Configuring qemu-plugin.symbols with command
+Program scripts/decodetree.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/decodetree.py)
+Program ../scripts/feature_to_c.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/gdbstub/../scripts/feature_to_c.py)
+Program scripts/modinfo-collect.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/modinfo-collect.py)
+Program scripts/modinfo-generate.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/modinfo-generate.py)
+Program scripts/rust/rust_root_crate.sh found: YES (/home/riscv/digcam-build/emu/scripts/rust/rust_root_crate.sh)
+Program dtc found: YES (/usr/bin/dtc)
+Program qemu-keymap found: NO
+Program /home/riscv/digcam-build/qb/pyvenv/bin/sphinx-build skipped: feature docs disabled
+Program /home/riscv/digcam-build/emu/scripts/decodetree.py found: YES (/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/decodetree.py)
+
+Executing subproject berkeley-softfloat-3 for machine: host 
+
+berkeley-softfloat-3| Project name: berkeley-softfloat-3
+berkeley-softfloat-3| Project version: undefined
+berkeley-softfloat-3| C compiler for the host machine: cc -m64 (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0")
+berkeley-softfloat-3| C linker for the host machine: cc -m64 ld.bfd 2.42
+berkeley-softfloat-3| Configuring platform.h using configuration
+berkeley-softfloat-3| Build targets in project: 170
+berkeley-softfloat-3| Subproject berkeley-softfloat-3 finished.
+
+
+Executing subproject berkeley-testfloat-3 for machine: host 
+
+berkeley-testfloat-3| Project name: berkeley-testfloat-3
+berkeley-testfloat-3| Project version: undefined
+berkeley-testfloat-3| C compiler for the host machine: cc -m64 (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0")
+berkeley-testfloat-3| C linker for the host machine: cc -m64 ld.bfd 2.42
+berkeley-testfloat-3| Configuring platform.h using configuration
+berkeley-testfloat-3| Compiler for C supports arguments -Wno-ignored-pragmas: NO
+berkeley-testfloat-3| Build targets in project: 172
+berkeley-testfloat-3| Subproject berkeley-testfloat-3 finished.
+
+Program env found: YES (/usr/bin/env)
+Program ../docker/docker.py found: YES (/home/riscv/digcam-build/emu/tests/tcg/../docker/docker.py)
+Program gdb found: YES (/usr/bin/gdb)
+Program ./scripts/check_plugin_output.sh found: YES (/home/riscv/digcam-build/emu/tests/tcg/./scripts/check_plugin_output.sh)
+Program ../guest-debug/run-test.py found: YES (/home/riscv/digcam-build/emu/tests/tcg/../guest-debug/run-test.py)
+Program ./scripts/record_replay.sh found: YES (/home/riscv/digcam-build/emu/tests/tcg/./scripts/record_replay.sh)
+Program ./scripts/run_and_diff.sh found: YES (/home/riscv/digcam-build/emu/tests/tcg/./scripts/run_and_diff.sh)
+Program ./scripts/run_with_input.sh found: YES (/home/riscv/digcam-build/emu/tests/tcg/./scripts/run_with_input.sh)
+Program ./scripts/run_and_check_forbidden_output.sh found: YES (/home/riscv/digcam-build/emu/tests/tcg/./scripts/run_and_check_forbidden_output.sh)
+Program ./validate-memory-counts.py found: YES (/home/riscv/digcam-build/emu/tests/tcg/multiarch/system/./validate-memory-counts.py)
+Program plugin/regex-compare.sh found: YES (/home/riscv/digcam-build/emu/tests/tcg/multiarch/plugin/regex-compare.sh)
+Program ./validate-patch.py found: YES (/home/riscv/digcam-build/emu/tests/tcg/x86_64/system/./validate-patch.py)
+Program riscv64-linux-gnu-gcc found: NO
+Program diff found: YES (/usr/bin/diff)
+Program dbus-daemon found: YES (/usr/bin/dbus-daemon)
+Run-time dependency sysprof-capture-4 found: NO  (tried pkg-config)
+Run-time dependency glib-2.0 found: YES 2.80.0
+Program initrd-stress.sh found: YES (/home/riscv/digcam-build/emu/tests/migration-stress/initrd-stress.sh)
+Build targets in project: 242
+
+qemu 11.1.50
+
+  Build environment
+    Build directory                 : /home/riscv/digcam-build/qb
+    Source path                     : /home/riscv/digcam-build/emu
+    Download dependencies           : YES
+
+  Directories
+    Install prefix                  : /usr/local
+    BIOS directory                  : share/qemu
+    firmware path                   : share/qemu-firmware
+    binary directory                : /usr/local/bin
+    library directory               : /usr/local/lib/x86_64-linux-gnu
+    module directory                : lib/x86_64-linux-gnu/qemu
+    libexec directory               : /usr/local/libexec
+    include directory               : /usr/local/include
+    config directory                : /usr/local/etc
+    local state directory           : /var/local
+    Manual directory                : /usr/local/share/man
+    Doc directory                   : /usr/local/share/doc
+
+  Host binaries
+    python                          : /home/riscv/digcam-build/qb/pyvenv/bin/python3 (version: 3.12)
+    sphinx-build                    : NO
+    iasl                            : NO
+    genisoimage                     : 
+
+  Configurable features
+    Documentation                   : NO
+    system-mode emulation           : NO
+    user-mode emulation             : YES
+    block layer                     : NO
+    Install blobs                   : YES
+    module support                  : NO
+    fuzzing support                 : NO
+    Trace backends                  : log
+    QOM debugging                   : YES
+    Relocatable install             : YES
+    vhost-kernel support            : YES
+    vhost-net support               : YES
+    vhost-user support              : YES
+    vhost-user-crypto support       : YES
+    vhost-user-blk server support   : NO
+    vhost-vdpa support              : YES
+    build guest agent               : NO
+
+  Compilation
+    host CPU                        : x86_64
+    host endianness                 : little
+    C compiler                      : cc -m64
+    Host C compiler                 : cc -m64
+    C++ compiler                    : c++ -m64
+    Objective-C compiler            : NO
+    Rust support                    : NO
+    CFLAGS                          : -g -O2
+    CXXFLAGS                        : -g -O2
+    QEMU_CFLAGS                     : -mcx16 -msse2 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -fno-strict-aliasing -fno-common -fwrapv -ftrivial-auto-var-init=zero -fzero-init-padding-bits=all -fzero-call-used-regs=used-gpr -fstack-protector-strong
+    QEMU_CXXFLAGS                   : -mcx16 -msse2 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -fno-strict-aliasing -fno-common -fwrapv -ftrivial-auto-var-init=zero -fzero-init-padding-bits=all -fzero-call-used-regs=used-gpr -D__STDC_LIMIT_MACROS -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -fstack-protector-strong
+    QEMU_LDFLAGS                    : -fstack-protector-strong -Wl,-z,relro -Wl,-z,now
+    link-time optimization (LTO)    : NO
+    PIE                             : YES
+    static build                    : NO
+    malloc trim support             : YES
+    membarrier                      : NO
+    debug graph lock                : NO
+    debug stack usage               : NO
+    mutex debugging                 : NO
+    memory allocator                : system
+    avx2 optimization               : YES
+    avx512bw optimization           : YES
+    gcov                            : NO
+    thread sanitizer                : NO
+    CFI support                     : NO
+    strip binaries                  : NO
+    sparse                          : NO
+    mingw32 support                 : NO
+
+  TCG tests
+    gdb                             : /usr/bin/gdb
+    container command               : NO
+    container registry              : registry.gitlab.com/qemu-project/qemu
+    cc for riscv64-linux-user       : NO
+
+  Targets and accelerators
+    TCG support                     : YES
+    TCG backend                     : native (x86_64)
+    TCG plugins                     : YES
+    TCG debug enabled               : NO
+    syscall buffer debugging support: NO
+    target list                     : riscv64-linux-user
+
+  Block layer support
+    coroutine backend               : ucontext
+    coroutine pool                  : YES
+
+  Crypto
+    TLS priority                    : NORMAL
+    GNUTLS support                  : NO
+    libgcrypt                       : NO
+    nettle                          : NO
+    SM4 ALG support                 : NO
+    SM3 ALG support                 : NO
+    AF_ALG support                  : NO
+    rng-none                        : NO
+    Linux keyring                   : YES
+    Linux keyutils                  : NO
+
+  User interface
+    D-Bus display                   : NO
+    SDL support                     : NO
+    SDL image support               : NO
+    GTK support                     : NO
+    pixman                          : NO
+    VTE support                     : NO
+    PNG support                     : NO
+    VNC support                     : NO
+    VNC D-Bus server (qemu-vnc)     : NO
+    spice protocol support          : NO
+    curses support                  : NO
+    brlapi support                  : NO
+
+  Graphics backends
+    VirGL support                   : NO
+    Rutabaga support                : NO
+
+  Audio backends
+    OSS support                     : NO
+    sndio support                   : NO
+    ALSA support                    : NO
+    PulseAudio support              : NO
+    PipeWire support                : NO
+    JACK support                    : NO
+
+  Network backends
+    AF_XDP support                  : NO
+    passt support                   : NO
+    slirp support                   : NO
+    vde support                     : NO
+    netmap support                  : NO
+    l2tpv3 support                  : NO
+
+  Dependencies
+    libtasn1                        : NO
+    PAM                             : NO
+    iconv support                   : NO
+    blkio support                   : NO
+    curl support                    : NO
+    Multipath support               : NO
+    Linux AIO support               : NO
+    Linux io_uring support          : NO
+    ATTR/XATTR support              : YES
+    RDMA support                    : NO
+    fdt support                     : NO
+    libcap-ng support               : NO
+    bpf support                     : NO
+    rbd support                     : NO
+    smartcard support               : NO
+    U2F support                     : NO
+    libusb                          : NO
+    usb net redir                   : NO
+    OpenGL support (epoxy)          : NO
+    GBM                             : NO
+    libiscsi support                : NO
+    libnfs support                  : NO
+    seccomp support                 : NO
+    hv-balloon support              : NO
+    TPM support                     : YES
+    IGVM support                    : NO
+    libssh support                  : NO
+    lzo support                     : NO
+    snappy support                  : NO
+    bzip2 support                   : NO
+    lzfse support                   : NO
+    zstd support                    : NO
+    Query Processing Library support: NO
+    UADK Library support            : NO
+    qatzip support                  : NO
+    NUMA host support               : NO
+    capstone                        : YES 4.0.2
+    libpmem support                 : NO
+    libdaxctl support               : NO
+    libcbor support                 : NO
+    libudev                         : NO
+    FUSE lseek                      : NO
+    selinux                         : YES 3.5
+    libdw                           : NO
+    valgrind                        : NO
+
+  Subprojects (for host machine)
+    berkeley-softfloat-3            : YES
+    berkeley-testfloat-3            : YES
+    libvduse                        : YES
+    libvhost-user                   : YES
+
+  User defined options
+    Native files                    : config-meson.cross
+    docs                            : disabled
+    plugins                         : true
+    werror                          : false
+
+Found ninja-1.11.1 at /usr/bin/ninja
+Running postconf script '/home/riscv/digcam-build/qb/pyvenv/bin/python3 /home/riscv/digcam-build/emu/scripts/symlink-install-tree.py'
+[1/391] Generating qemu-version.h with a custom command (wrapped by meson to capture output)
+fatal: No names found, cannot describe anything.
+
+[2/391] Generating config-poison.h with a custom command (wrapped by meson to capture output)
+[3/391] Generating qemu-img-cmds.h with a custom command (wrapped by meson to capture output)
+[4/391] Generating qemu-options.def with a custom command (wrapped by meson to capture output)
+[5/391] Generating trace/trace-root.h with a custom command
+[6/391] Generating trace/trace-root.c with a custom command
+[7/391] Generating trace/trace-crypto.h with a custom command
+[8/391] Generating trace/trace-crypto.c with a custom command
+[9/391] Generating trace/trace-qapi.h with a custom command
+[10/391] Generating trace/trace-qapi.c with a custom command
+[11/391] Generating trace/trace-qom.h with a custom command
+[12/391] Generating trace/trace-qom.c with a custom command
+[13/391] Generating trace/trace-monitor.h with a custom command
+[14/391] Generating trace/trace-monitor.c with a custom command
+[15/391] Generating trace/trace-util.h with a custom command
+[16/391] Generating trace/trace-util.c with a custom command
+[17/391] Generating trace/trace-gdbstub.h with a custom command
+[18/391] Generating trace/trace-gdbstub.c with a custom command
+[19/391] Generating trace/trace-tools_qemu_vnc.h with a custom command
+[20/391] Generating trace/trace-tools_qemu_vnc.c with a custom command
+[21/391] Generating trace/trace-linux_user.h with a custom command
+[22/391] Generating trace/trace-linux_user.c with a custom command
+[23/391] Generating trace/trace-accel_tcg.h with a custom command
+[24/391] Generating trace/trace-accel_tcg.c with a custom command
+[25/391] Generating trace/trace-hw_core.h with a custom command
+[26/391] Generating trace/trace-hw_core.c with a custom command
+[27/391] Generating trace/trace-target_arm.h with a custom command
+[28/391] Generating trace/trace-target_arm.c with a custom command
+[29/391] Generating trace/trace-target_arm_hvf.h with a custom command
+[30/391] Generating trace/trace-target_arm_hvf.c with a custom command
+[31/391] Generating trace/trace-target_arm_tcg.h with a custom command
+[32/391] Generating trace/trace-target_arm_tcg.c with a custom command
+[33/391] Generating qapi/shared QAPI source files with a custom command
+[34/391] Generating trace/trace-target_hppa.h with a custom command
+[35/391] Generating trace/trace-target_hppa.c with a custom command
+[36/391] Generating trace/trace-target_i386.h with a custom command
+[37/391] Generating trace/trace-target_i386.c with a custom command
+[38/391] Generating trace/trace-target_i386_kvm.h with a custom command
+[39/391] Generating trace/trace-target_i386_kvm.c with a custom command
+[40/391] Generating trace/trace-target_i386_whpx.h with a custom command
+[41/391] Generating trace/trace-target_i386_whpx.c with a custom command
+[42/391] Generating trace/trace-target_loongarch.h with a custom command
+[43/391] Generating trace/trace-target_loongarch.c with a custom command
+[44/391] Generating trace/trace-target_mips_tcg.h with a custom command
+[45/391] Generating trace/trace-target_mips_tcg.c with a custom command
+[46/391] Generating trace/trace-target_ppc.h with a custom command
+[47/391] Generating trace/trace-target_ppc.c with a custom command
+[48/391] Generating trace/trace-target_riscv.h with a custom command
+[49/391] Generating trace/trace-target_riscv.c with a custom command
+[50/391] Generating trace/trace-target_s390x.h with a custom command
+[51/391] Generating trace/trace-target_s390x.c with a custom command
+[52/391] Generating trace/trace-target_s390x_kvm.h with a custom command
+[53/391] Generating trace/trace-target_s390x_kvm.c with a custom command
+[54/391] Generating trace/trace-target_sparc.h with a custom command
+[55/391] Generating trace/trace-target_sparc.c with a custom command
+[56/391] Generating ui/shader/texture-blit-frag.h with a custom command (wrapped by meson to capture output)
+[57/391] Generating ui/shader/texture-blit-vert.h with a custom command (wrapped by meson to capture output)
+[58/391] Generating ui/shader/texture-blit-flip-vert.h with a custom command (wrapped by meson to capture output)
+[59/391] Generating gdbstub/gdbstub-xml.c with a custom command (wrapped by meson to capture output)
+[60/391] Compiling C object libqom.a.p/qom_container.c.o
+[61/391] Compiling C object libqom.a.p/qom_object_interfaces.c.o
+[62/391] Compiling C object libqom.a.p/qom_qom-qobject.c.o
+[63/391] Compiling C object libevent-loop-base.a.p/event-loop-base.c.o
+[64/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-introspect.c.o
+[65/391] Compiling C object libqom.a.p/qom_object.c.o
+[66/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types.c.o
+[67/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit.c.o
+[68/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-commands.c.o
+[69/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-init-commands.c.o
+[70/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-emit-events.c.o
+[71/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-events.c.o
+[72/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-builtin-types.c.o
+[73/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-authz.c.o
+[74/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-builtin-visit.c.o
+[75/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-authz.c.o
+[76/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-block.c.o
+[77/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-block.c.o
+[78/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-block-core.c.o
+[79/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-block-export.c.o
+[80/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-block-export.c.o
+[81/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-char.c.o
+[82/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-char.c.o
+[83/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-common.c.o
+[84/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-common.c.o
+[85/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-compat.c.o
+[86/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-compat.c.o
+[87/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-control.c.o
+[88/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-control.c.o
+[89/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-crypto.c.o
+[90/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-block-core.c.o
+[91/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-cxl.c.o
+[92/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-crypto.c.o
+[93/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-dump.c.o
+[94/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-cxl.c.o
+[95/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-dump.c.o
+[96/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-ebpf.c.o
+[97/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-ebpf.c.o
+[98/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-error.c.o
+[99/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-error.c.o
+[100/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-introspect.c.o
+[101/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-job.c.o
+[102/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-introspect.c.o
+[103/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-machine-common.c.o
+[104/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-job.c.o
+[105/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-machine-common.c.o
+[106/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-machine.c.o
+[107/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-machine-s390x.c.o
+[108/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-machine-s390x.c.o
+[109/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-migration.c.o
+[110/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-machine.c.o
+[111/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-misc.c.o
+[112/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-migration.c.o
+[113/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-misc.c.o
+[114/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-net.c.o
+[115/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-pragma.c.o
+[116/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-pragma.c.o
+[117/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-qom.c.o
+[118/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-net.c.o
+[119/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-replay.c.o
+[120/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-replay.c.o
+[121/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-run-state.c.o
+[122/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-run-state.c.o
+[123/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-qom.c.o
+[124/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-sockets.c.o
+[125/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-stats.c.o
+[126/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-sockets.c.o
+[127/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-trace.c.o
+[128/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-trace.c.o
+[129/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-stats.c.o
+[130/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-transaction.c.o
+[131/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-vfio.c.o
+[132/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-transaction.c.o
+[133/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-vfio.c.o
+[134/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-virtio.c.o
+[135/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-types-yank.c.o
+[136/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-yank.c.o
+[137/391] Compiling C object libqemuutil.a.p/meson-generated_.._qapi_qapi-visit-virtio.c.o
+[138/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-root.c.o
+[139/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-crypto.c.o
+[140/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-qapi.c.o
+[141/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-qom.c.o
+[142/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-monitor.c.o
+[143/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-util.c.o
+[144/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-gdbstub.c.o
+[145/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-tools_qemu_vnc.c.o
+[146/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-linux_user.c.o
+[147/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-accel_tcg.c.o
+[148/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-hw_core.c.o
+[149/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_arm.c.o
+[150/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_arm_hvf.c.o
+[151/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_arm_tcg.c.o
+[152/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_hppa.c.o
+[153/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_i386.c.o
+[154/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_i386_kvm.c.o
+[155/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_i386_whpx.c.o
+[156/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_loongarch.c.o
+[157/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_mips_tcg.c.o
+[158/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_ppc.c.o
+[159/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_riscv.c.o
+[160/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_s390x.c.o
+[161/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_s390x_kvm.c.o
+[162/391] Compiling C object libqemuutil.a.p/meson-generated_.._trace_trace-target_sparc.c.o
+[163/391] Compiling C object libqemuutil.a.p/qapi_opts-visitor.c.o
+[164/391] Compiling C object libqemuutil.a.p/qapi_qapi-clone-visitor.c.o
+[165/391] Compiling C object libqemuutil.a.p/qapi_qapi-dealloc-visitor.c.o
+[166/391] Compiling C object libqemuutil.a.p/qapi_qapi-forward-visitor.c.o
+[167/391] Compiling C object libqemuutil.a.p/qapi_qapi-util.c.o
+[168/391] Compiling C object libqemuutil.a.p/qapi_qapi-visit-core.c.o
+[169/391] Compiling C object libqemuutil.a.p/qapi_qobject-input-visitor.c.o
+[170/391] Compiling C object libqemuutil.a.p/qapi_qobject-output-visitor.c.o
+[171/391] Compiling C object libqemuutil.a.p/qapi_string-input-visitor.c.o
+[172/391] Compiling C object libqemuutil.a.p/qobject_qnull.c.o
+[173/391] Compiling C object libqemuutil.a.p/qapi_string-output-visitor.c.o
+[174/391] Compiling C object libqemuutil.a.p/qobject_qnum.c.o
+[175/391] Compiling C object libqemuutil.a.p/qobject_qstring.c.o
+[176/391] Compiling C object libqemuutil.a.p/qobject_qlist.c.o
+[177/391] Compiling C object libqemuutil.a.p/qobject_qdict.c.o
+[178/391] Compiling C object libqemuutil.a.p/qobject_qbool.c.o
+[179/391] Compiling C object libqemuutil.a.p/qobject_qlit.c.o
+[180/391] Compiling C object libqemuutil.a.p/qobject_qjson.c.o
+[181/391] Compiling C object libqemuutil.a.p/qobject_qobject.c.o
+[182/391] Compiling C object libqemuutil.a.p/qobject_json-lexer.c.o
+[183/391] Compiling C object libqemuutil.a.p/qobject_json-writer.c.o
+[184/391] Compiling C object libqemuutil.a.p/qobject_json-streamer.c.o
+[185/391] Compiling C object libqemuutil.a.p/qobject_json-parser.c.o
+[186/391] Compiling C object libqemuutil.a.p/qobject_block-qdict.c.o
+[187/391] Compiling C object libqemuutil.a.p/util_osdep.c.o
+[188/391] Compiling C object libqemuutil.a.p/util_unicode.c.o
+[189/391] Compiling C object libqemuutil.a.p/util_qemu-timer-common.c.o
+[190/391] Compiling C object libqemuutil.a.p/util_cutils.c.o
+[191/391] Compiling C object libqemuutil.a.p/util_thread-context.c.o
+[192/391] Compiling C object libqemuutil.a.p/util_fdmon-poll.c.o
+[193/391] Compiling C object libqemuutil.a.p/util_aio-posix.c.o
+[194/391] Compiling C object libqemuutil.a.p/util_fdmon-epoll.c.o
+[195/391] Compiling C object libqemuutil.a.p/util_compatfd.c.o
+[196/391] Compiling C object libqemuutil.a.p/util_event_notifier-posix.c.o
+[197/391] Compiling C object libqemuutil.a.p/util_mmap-alloc.c.o
+[198/391] Compiling C object libqemuutil.a.p/util_oslib-posix.c.o
+[199/391] Compiling C object libqemuutil.a.p/util_qemu-thread-posix.c.o
+[200/391] Compiling C object libqemuutil.a.p/util_memfd.c.o
+[201/391] Compiling C object libqemuutil.a.p/util_drm.c.o
+[202/391] Compiling C object libqemuutil.a.p/util_defer-call.c.o
+[203/391] Compiling C object libqemuutil.a.p/util_datadir.c.o
+[204/391] Compiling C object libqemuutil.a.p/util_envlist.c.o
+[205/391] Compiling C object libqemuutil.a.p/util_path.c.o
+[206/391] Compiling C object libqemuutil.a.p/util_event.c.o
+[207/391] Compiling C object libqemuutil.a.p/util_module.c.o
+[208/391] Compiling C object libqemuutil.a.p/util_hexdump.c.o
+[209/391] Compiling C object libqemuutil.a.p/util_host-utils.c.o
+[210/391] Compiling C object libqemuutil.a.p/util_bitops.c.o
+[211/391] Compiling C object libqemuutil.a.p/util_bitmap.c.o
+[212/391] Compiling C object libqemuutil.a.p/util_fifo8.c.o
+[213/391] Compiling C object libqemuutil.a.p/util_cacheflush.c.o
+[214/391] Compiling C object libqemuutil.a.p/util_error.c.o
+[215/391] Compiling C object libqemuutil.a.p/util_error-report.c.o
+[216/391] Compiling C object libqemuutil.a.p/util_qemu-print.c.o
+[217/391] Compiling C object libqemuutil.a.p/util_id.c.o
+[218/391] Compiling C object libqemuutil.a.p/util_notify.c.o
+[219/391] Compiling C object libqemuutil.a.p/util_qemu-config.c.o
+[220/391] Compiling C object libqemuutil.a.p/util_qemu-progress.c.o
+[221/391] Compiling C object libqemuutil.a.p/util_keyval.c.o
+[222/391] Compiling C object libqemuutil.a.p/util_qemu-option.c.o
+[223/391] Compiling C object libqemuutil.a.p/util_crc32.c.o
+[224/391] Compiling C object libqemuutil.a.p/util_crc32c.c.o
+[225/391] Compiling C object libqemuutil.a.p/util_uuid.c.o
+[226/391] Compiling C object libqemuutil.a.p/util_getauxval.c.o
+[227/391] Compiling C object libqemuutil.a.p/util_rcu.c.o
+[228/391] Compiling C object libqemuutil.a.p/util_log.c.o
+[229/391] Compiling C object libqemuutil.a.p/util_qdist.c.o
+[230/391] Compiling C object libqemuutil.a.p/util_qht.c.o
+[231/391] Compiling C object libqemuutil.a.p/util_range.c.o
+[232/391] Compiling C object libqemuutil.a.p/util_qsp.c.o
+[233/391] Compiling C object libqemuutil.a.p/util_systemd.c.o
+[234/391] Compiling C object libqemuutil.a.p/util_reserved-region.c.o
+[235/391] Compiling C object libqemuutil.a.p/util_transactions.c.o
+[236/391] Compiling C object libqemuutil.a.p/util_guest-random.c.o
+[237/391] Compiling C object libqemuutil.a.p/util_int128.c.o
+[238/391] Compiling C object libqemuutil.a.p/util_memalign.c.o
+[239/391] Compiling C object libqemuutil.a.p/util_interval-tree.c.o
+[240/391] Compiling C object libqemuutil.a.p/util_lockcnt.c.o
+[241/391] Compiling C object libqemuutil.a.p/util_cpuinfo-i386.c.o
+[242/391] Compiling C object libqemuutil.a.p/crypto_clmul.c.o
+[243/391] Compiling C object libqemuutil.a.p/crypto_init.c.o
+[244/391] Compiling C object libqemuutil.a.p/crypto_sm4.c.o
+[245/391] Compiling C object libqemuutil.a.p/crypto_aes.c.o
+[246/391] Compiling C object libqemuutil.a.p/crypto_random-platform.c.o
+[247/391] Compiling C object libqemuutil.a.p/trace_control.c.o
+[248/391] Compiling C object libqemuutil.a.p/stubs_cpu-get-clock.c.o
+[249/391] Compiling C object libqemuutil.a.p/stubs_iothread-lock.c.o
+[250/391] Compiling C object libqemuutil.a.p/stubs_fdset.c.o
+[251/391] Compiling C object libqemuutil.a.p/stubs_is-daemonized.c.o
+[252/391] Compiling C object libqemuutil.a.p/stubs_monitor-core.c.o
+[253/391] Compiling C object libqemuutil.a.p/stubs_monitor-cur.c.o
+[254/391] Compiling C object libqemuutil.a.p/stubs_monitor-hmp.c.o
+[255/391] Compiling C object libqemuutil.a.p/stubs_qapi-event-emit.c.o
+[256/391] Compiling C object libqemuutil.a.p/stubs_replay-mode.c.o
+[257/391] Compiling C object libqemuutil.a.p/stubs_trace-control.c.o
+[258/391] Compiling C object libqemuutil.a.p/stubs_qtest.c.o
+[259/391] Compiling C object libqemuutil.a.p/stubs_vm-stop.c.o
+[260/391] Compiling C object libqemuutil.a.p/stubs_vmstate.c.o
+[261/391] Compiling C object libqemuutil.a.p/stubs_cpu-synchronize-state.c.o
+[262/391] Compiling C object libqemuutil.a.p/stubs_cpu-destroy-address-spaces.c.o
+[263/391] Compiling C object libqemuutil.a.p/stubs_qom-compat-properties.c.o
+[264/391] Compiling C object libqemuutil.a.p/stubs_qdev.c.o
+[265/391] Compiling C object libqemuutil.a.p/stubs_replay.c.o
+[266/391] Compiling C object libqemuutil.a.p/stubs_hotplug-stubs.c.o
+[267/391] Compiling C object libqemuutil.a.p/stubs_sysbus.c.o
+[268/391] Compiling C object libqemuutil.a.p/semihosting_stubs-all.c.o
+[269/391] Compiling C object libqemuutil.a.p/semihosting_stubs-system.c.o
+[270/391] Compiling C object libqemuutil.a.p/semihosting_arm-compat-semi-stub.c.o
+[271/391] Compiling C object libqemuutil.a.p/fsdev_qemu-fsdev-dummy.c.o
+[272/391] Compiling C object libqemuutil.a.p/migration_vfio-stub.c.o
+[273/391] Compiling C object libqemuutil.a.p/net_vhost-user-stub.c.o
+[274/391] Compiling C object libqemuutil.a.p/net_vhost-vdpa-stub.c.o
+[275/391] Linking static target libqemuutil.a
+[276/391] Compiling C object linux-user/gen-vdso.p/gen-vdso.c.o
+[277/391] Linking target linux-user/gen-vdso
+[278/391] Compiling C object libhwcore.a.p/hw_core_bus.c.o
+[279/391] Compiling C object libhwcore.a.p/hw_core_gpio.c.o
+[280/391] Compiling C object libhwcore.a.p/hw_core_qdev-properties.c.o
+[281/391] Compiling C object libhwcore.a.p/hw_core_resetcontainer.c.o
+[282/391] Compiling C object libhwcore.a.p/hw_core_qdev.c.o
+[283/391] Compiling C object libhwcore.a.p/hw_core_resettable.c.o
+[284/391] Compiling C object libhwcore.a.p/hw_core_vmstate-if.c.o
+[285/391] Compiling C object libhwcore.a.p/hw_core_irq.c.o
+[286/391] Compiling C object libhwcore.a.p/hw_core_clock.c.o
+[287/391] Compiling C object libhwcore.a.p/hw_core_qdev-clock.c.o
+[288/391] Compiling C object libuser.a.p/semihosting_user.c.o
+[289/391] Compiling C object libuser.a.p/accel_accel-user.c.o
+[290/391] Compiling C object libuser.a.p/semihosting_guestfd.c.o
+[291/391] Compiling C object libuser.a.p/accel_tcg_cpu-exec-common.c.o
+[292/391] Compiling C object libuser.a.p/accel_tcg_cpu-exec.c.o
+[293/391] Compiling C object libuser.a.p/accel_tcg_tcg-runtime.c.o
+[294/391] Compiling C object libuser.a.p/accel_tcg_tb-maint.c.o
+[295/391] Compiling C object libuser.a.p/accel_tcg_tcg-all.c.o
+[296/391] Compiling C object libuser.a.p/accel_tcg_tcg-stats.c.o
+[297/391] Compiling C object libuser.a.p/accel_tcg_translate-all.c.o
+[298/391] Compiling C object libuser.a.p/accel_tcg_translator.c.o
+[299/391] Compiling C object libuser.a.p/accel_tcg_plugin-gen.c.o
+[300/391] Compiling C object libuser.a.p/accel_tcg_tcg-runtime-gvec.c.o
+[301/391] Compiling C object libuser.a.p/accel_tcg_user-exec-stub.c.o
+[302/391] Compiling C object libuser.a.p/tcg_optimize.c.o
+[303/391] Compiling C object libuser.a.p/accel_tcg_user-exec.c.o
+[304/391] Compiling C object libuser.a.p/tcg_region.c.o
+[305/391] Compiling C object libuser.a.p/tcg_tcg-common.c.o
+[306/391] Compiling C object libuser.a.p/tcg_tcg-op.c.o
+[307/391] Compiling C object libuser.a.p/tcg_tcg.c.o
+[308/391] Compiling C object libuser.a.p/tcg_tcg-op-ldst.c.o
+[309/391] Compiling C object libuser.a.p/tcg_tcg-op-vec.c.o
+[310/391] Compiling C object libuser.a.p/tcg_perf.c.o
+[311/391] Compiling C object libuser.a.p/plugins_user.c.o
+[312/391] Compiling C object libuser.a.p/plugins_api-user.c.o
+[313/391] Compiling C object libuser.a.p/plugins_api.c.o
+[314/391] Compiling C object libuser.a.p/tcg_tcg-op-gvec.c.o
+[315/391] Compiling C object libuser.a.p/hw_core_cpu-user.c.o
+[316/391] Compiling C object libuser.a.p/hw_core_qdev-user.c.o
+[317/391] Compiling C object libuser.a.p/plugins_core.c.o
+[318/391] Compiling C object libuser.a.p/gdbstub_syscalls.c.o
+[319/391] Compiling C object libuser.a.p/gdbstub_gdbstub.c.o
+[320/391] Compiling C object libuser.a.p/gdbstub_user.c.o
+[321/391] Compiling C object libuser.a.p/cpu-target.c.o
+[322/391] Compiling C object libuser.a.p/common-user_mmap-min-addr.c.o
+[323/391] Compiling C object libuser.a.p/common-user_safe-syscall.S.o
+[324/391] Compiling C object libuser.a.p/common-user_safe-syscall-error.c.o
+[325/391] Compiling C object libuser.a.p/common-user_probe-guest-base.c.o
+[326/391] Compiling C object libuser.a.p/common-user_selfmap.c.o
+[327/391] Generating 'libqemu-riscv64-linux-user.a.p/syscall_nr.h'
+[328/391] Generating 'libqemu-riscv64-linux-user.a.p/decode-insn16.c.inc'
+[329/391] Generating 'libcommon.a.p/decode-insns.c.inc'
+[330/391] Generating 'libqemu-riscv64-linux-user.a.p/decode-insn32.c.inc'
+[331/391] Compiling C object libcommon.a.p/meson-generated_.._gdbstub_gdbstub-xml.c.o
+[332/391] Compiling C object libcommon.a.p/accel_accel-common.c.o
+[333/391] Compiling C object libcommon.a.p/disas_riscv-xthead.c.o
+[334/391] Compiling C object libcommon.a.p/disas_riscv-xventana.c.o
+[335/391] Compiling C object libcommon.a.p/disas_riscv-xlrbr.c.o
+[336/391] Compiling C object libcommon.a.p/disas_capstone.c.o
+[337/391] Compiling C object libcommon.a.p/disas_disas-host.c.o
+[338/391] Compiling C object libcommon.a.p/disas_disas-target.c.o
+[339/391] Compiling C object libcommon.a.p/disas_objdump.c.o
+[340/391] Compiling C object libcommon.a.p/disas_riscv.c.o
+[341/391] Compiling C object libcommon.a.p/disas_disas-common.c.o
+[342/391] Compiling C object libcommon.a.p/plugins_loader.c.o
+[343/391] Compiling C object libcommon.a.p/hw_core_cpu-common.c.o
+[344/391] Compiling C object libcommon.a.p/hw_core_machine-smp.c.o
+[345/391] Compiling C object libcommon.a.p/cpu-common.c.o
+[346/391] Compiling C object libcommon.a.p/page-vary-common.c.o
+[347/391] Compiling C object libcommon.a.p/target-info.c.o
+[348/391] Generating 'libqemu-riscv64-linux-user.a.p/decode-xthead.c.inc'
+[349/391] Generating 'libqemu-riscv64-linux-user.a.p/decode-XVentanaCondOps.c.inc'
+[350/391] Generating 'libqemu-riscv64-linux-user.a.p/decode-xmips.c.inc'
+[351/391] Generating 'libqemu-riscv64-linux-user.a.p/decode-xlrbr.c.inc'
+[352/391] Generating 'libqemu-riscv64-linux-user.a.p/vdso-64.c.inc'
+[353/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_riscv_cpu_loop.c.o
+[354/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_riscv_elfload.c.o
+[355/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_riscv_signal.c.o
+[356/391] Compiling C object libqemu-riscv64-linux-user.a.p/target-info-stub.c.o
+[357/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_common-semi-target.c.o
+[358/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_cpu.c.o
+[359/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_gdbstub.c.o
+[360/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_bitmanip_helper.c.o
+[361/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_cpu_helper.c.o
+[362/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_csr.c.o
+[363/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_crypto_helper.c.o
+[364/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_fpu_helper.c.o
+[365/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_m128_helper.c.o
+[366/391] Compiling C object libcommon.a.p/fpu_softfloat.c.o
+[367/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_op_helper.c.o
+[368/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_tcg-cpu.c.o
+[369/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_vcrypto_helper.c.o
+[370/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_translate.c.o
+[371/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_vector_internals.c.o
+[372/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_zce_helper.c.o
+[373/391] Compiling C object libqemu-riscv64-linux-user.a.p/semihosting_syscalls.c.o
+[374/391] Compiling C object libqemu-riscv64-linux-user.a.p/semihosting_arm-compat-semi.c.o
+[375/391] Compiling C object libqemu-riscv64-linux-user.a.p/gdbstub_user-target.c.o
+[376/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_elfload.c.o
+[377/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_exit.c.o
+[378/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_fd-trans.c.o
+[379/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_linuxload.c.o
+[380/391] Compiling C object libqemu-riscv64-linux-user.a.p/target_riscv_tcg_vector_helper.c.o
+[381/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_main.c.o
+[382/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_mmap.c.o
+[383/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_signal.c.o
+[384/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_strace.c.o
+[385/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_thunk.c.o
+[386/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_uaccess.c.o
+[387/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_uname.c.o
+[388/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_semihost.c.o
+[389/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_plugin-api.c.o
+[390/391] Compiling C object libqemu-riscv64-linux-user.a.p/linux-user_syscall.c.o
+[391/391] Linking target qemu-riscv64

@@ -1,0 +1,1 @@
+PASS unquantized FDCT 10000 blocks, 640000 coefficients, mismatches=0

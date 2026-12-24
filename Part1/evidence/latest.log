@@ -1,0 +1,52 @@
+50 / gprof and equal-flag benchmark
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  us/call  us/call  name    
+ 72.73      0.24     0.24  4096000     0.06     0.08  F.constprop.0
+ 18.18      0.30     0.06 65536000     0.00     0.00  Y
+  6.06      0.32     0.02  4096000     0.00     0.00  CodecPushPixel
+  3.03      0.33     0.01  8192000     0.00     0.00  C
+  0.00      0.33     0.00  4096000     0.00     0.00  CodecPopPixel
+  0.00      0.33     0.00    64000     0.00     4.84  CodecDoFdct
+  0.00      0.33     0.00    16384     0.00     0.00  UatSend
+  0.00      0.33     0.00     8320     0.00     0.00  CcdPopPixel
+  0.00      0.33     0.00     8192     0.00     0.00  CcdppPopPixel
+  0.00      0.33     0.00      500     0.00   660.00  CntrlCompressImage
+  0.00      0.33     0.00        1     0.00     0.00  CcdCapture
+codec us/frame [168.096, 231.274, 240.674, 319.28, 229.886, 250.336, 250.17, 202.04, 218.178] median 231.274
+optimized us/frame [107.944, 181.856, 123.73, 133.5, 211.938, 132.562, 227.35, 215.692, 133.99] median 133.99
+PASS 16384/16384 each run. Speedup 1.726x
+PASS unquantized FDCT 10000 blocks, 640000 coefficients, mismatches=0
+Rebuild isolated simulators (see spike.log and qemu.log)
+BUILT
+DIGCAM / spike / dct2 (0x5400000b mask 0xfe00707f)
+riscv64-unknown-elf-gcc () 16.1.0
+dct2 in camera: 10926:	54f6078b          	.insn	4, 0x54f6078b
+/home/riscv/digcam-build/sb/spike /home/riscv/riscv-lab/install/riscv64-unknown-elf/bin/pk vectors
+PASS dct2 signed lanes + overflow + XLEN sign extension: 4160/4160
+/home/riscv/digcam-build/sb/spike /home/riscv/riscv-lab/install/riscv64-unknown-elf/bin/pk camera x result.txt input.txt
+PASS DIGCAM 16384/16384, mismatches=0
+original
+instret=3144474
+PASS 16384
+portable
+instret=1786906
+PASS 16384
+custom
+instret=1458714
+PASS 16384
+DIGCAM / qemu / dct2 (0x5400000b mask 0xfe00707f)
+riscv64-unknown-linux-gnu-gcc (g6afcc4f6d) 16.1.0
+dct2 in camera: 10cc6:	54f6078b          	.insn	4, 0x54f6078b
+/home/riscv/digcam-build/qb/qemu-riscv64 vectors
+PASS dct2 signed lanes + overflow + XLEN sign extension: 4160/4160
+/home/riscv/digcam-build/qb/qemu-riscv64 camera x result.txt input.txt
+PASS DIGCAM 16384/16384, mismatches=0
+90 / host reference and RV32 cross-build only
+DIGCAM dct2 start
+DIGCAM bytes=16384 mismatches=0
+/home/riscv/digcam-build/sdk/software/digcam/digcam: ELF 32-bit LSB executable, UCB RISC-V, RVC, soft-float ABI, version 1 (SYSV), statically linked, with debug_info, not stripped
+PASS software checks. FPGA still requires hardware verification.

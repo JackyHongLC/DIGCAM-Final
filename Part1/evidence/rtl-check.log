@@ -1,0 +1,46 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/HW_SW/Final Project/Part1/tb.v" into library work
+INFO: [VRFC 10-311] analyzing module tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/HW_SW/Final Project/Part1/TCore20/rtl/core/e203_exu_decode.v" into library work
+INFO: [VRFC 10-311] analyzing module e203_exu_decode
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/HW_SW/Final Project/Part1/TCore20/rtl/core/e203_exu_alu_dpath.v" into library work
+INFO: [VRFC 10-311] analyzing module e203_exu_alu_dpath
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/HW_SW/Final Project/Part1/TCore20/rtl/general/sirv_gnrl_dffs.v" into library work
+INFO: [VRFC 10-311] analyzing module sirv_gnrl_dfflrs
+INFO: [VRFC 10-311] analyzing module sirv_gnrl_dfflr
+INFO: [VRFC 10-311] analyzing module sirv_gnrl_dffl
+INFO: [VRFC 10-311] analyzing module sirv_gnrl_dffrs
+INFO: [VRFC 10-311] analyzing module sirv_gnrl_dffr
+INFO: [VRFC 10-311] analyzing module sirv_gnrl_ltch
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe tb -s test 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3645] port 'dec_rs1x0' remains unconnected for this instance [D:/HW_SW/Final Project/Part1/tb.v:9]
+WARNING: [VRFC 10-3645] port 'alu_req_alu_a0' remains unconnected for this instance [D:/HW_SW/Final Project/Part1/tb.v:12]
+WARNING: [VRFC 10-5021] port 'clk' is not connected on this instance [D:/HW_SW/Final Project/Part1/tb.v:12]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.e203_exu_decode
+Compiling module work.sirv_gnrl_dffl(DW=33)
+Compiling module work.e203_exu_alu_dpath
+Compiling module work.tb
+Built simulation snapshot test
+
+****** xsim v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/test/xsim_script.tcl
+# xsim {test} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PASS E203 decode 54f6078b, rs1/rs2/rd, signed ALU 4097/4097, ADD control
+$finish called at time : 4098 ns : File "D:/HW_SW/Final Project/Part1/tb.v" Line 37
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec 21 16:21:34 2026...

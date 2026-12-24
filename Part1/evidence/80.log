@@ -1,0 +1,7 @@
+DIGCAM / qemu / dct2 (0x5400000b mask 0xfe00707f)
+riscv64-unknown-linux-gnu-gcc (g6afcc4f6d) 16.1.0
+dct2 in camera: 10cc6:	54f6078b          	.insn	4, 0x54f6078b
+/home/riscv/digcam-build/qb/qemu-riscv64 vectors
+PASS dct2 signed lanes + overflow + XLEN sign extension: 4160/4160
+/home/riscv/digcam-build/qb/qemu-riscv64 camera x result.txt input.txt
+PASS DIGCAM 16384/16384, mismatches=0
