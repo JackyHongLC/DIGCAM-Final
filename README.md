@@ -48,10 +48,10 @@
 | 組員 | 負責內容 |
 | --- | --- |
 | 姚廷華（edwardyao0324） | [Part 2](Part2/)　將程式移植到 PYNQ-Z2 的 ARM 處理器，實作 CCDPP 與 DCT 硬體加速，並與簡睿城共同測試 SD 卡讀寫。 |
-| 簡睿城 | [Part 1](Part1/)　與劉信宏共同進行 T-Core FPGA 上板測試。<br>[Part 2](Part2/)　與姚廷華共同測試 SD 卡讀寫。 |
-| 劉信宏（JackyHongLC） | [Part 1](Part1/)　使用 Profiler 分析程式效能並進行最佳化，設計 RISC-V 自訂指令 `dct2` 和 E203 硬體，以 Spike、QEMU 進行模擬驗證，並與簡睿城共同進行 T-Core FPGA 上板測試。 |
+| 簡睿城 | [Part 1](Part1/)　與劉信宏共同進行 Spike、QEMU 模擬驗證。<br>[Part 2](Part2/)　與姚廷華共同測試 SD 卡讀寫。 |
+| 劉信宏（JackyHongLC） | [Part 1](Part1/)　使用 Profiler 分析程式效能並進行最佳化，設計 RISC-V 自訂指令 `dct2` 和 E203 硬體，並與簡睿城共同進行 Spike、QEMU 模擬驗證。 |
 
-三位組員共同驗證與分析實驗結果，並撰寫及整理書面報告。
+三位組員共同進行 T-Core FPGA 上板測試、驗證與分析實驗結果，並撰寫及整理書面報告。
 
 ## 測試結果
 
