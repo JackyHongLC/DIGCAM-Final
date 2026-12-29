@@ -51,7 +51,7 @@
 | 簡睿城 | [Part 1](Part1/)　與劉信宏共同進行 T-Core FPGA 上板測試。<br>[Part 2](Part2/)　與姚廷華共同測試 SD 卡讀寫。 |
 | 劉信宏（JackyHongLC） | [Part 1](Part1/)　使用 Profiler 分析程式效能並進行最佳化，設計 RISC-V 自訂指令 `dct2` 和 E203 硬體，以 Spike、QEMU 進行模擬驗證，並與簡睿城共同進行 T-Core FPGA 上板測試。 |
 
-三位組員共同驗證與分析實驗結果、撰寫及整理書面報告，並整合 GitHub 專案。
+三位組員共同驗證與分析實驗結果，並撰寫及整理書面報告。
 
 ## 測試結果
 
